@@ -1,0 +1,3 @@
+vi Banking_Shopping.cpp
+c++ Banking_Shopping.cpp
+./a.out
